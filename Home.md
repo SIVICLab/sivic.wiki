@@ -9,15 +9,17 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 ***
 ### Creating a feature branch for new development
 
-1.  clone repo and checkout develop branch:   
-`git clone git@github.com:SIVICLab/sivic.git`
-`git checkout develop`
+1.  clone repo (only do this once the first time):  
+`git clone git@github.com:SIVICLab/sivic.git`  
 
-2.  create a feature branch, by convention feature/feature_name, that is based on the "develop" branch:  
-`git checkout -b feature/feature_name` develop
+2.  checkout develop branch:   
+`git checkout develop`  
 
-3.  After committing changes to your local feature branch, push the new branch to the remote:   
-`git push -u origin feature/feature_name`
+3.  create a feature branch, by convention feature/feature_name, that is based on the "develop" branch:  
+`git checkout -b feature/feature_name develop`    
+
+4.  After committing changes to your local feature branch, push the new branch to the remote:   
+`git push -u origin feature/feature_name`  
 
 ***
 
