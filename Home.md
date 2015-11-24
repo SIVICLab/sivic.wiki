@@ -47,11 +47,12 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 `git push`
 
 5.  If your feature is ready to merge into the remote develop branch:
-* add any test cases if you haven't already done so (test driven dev!), see below
-* run the test suite, see below  
-* submit a PR, see below
+  * add any test cases if you haven't already done so (test driven dev!), see below
+  * run the test suite, see below  
+  * submit a PR, see below  
+
 ***
-Create a Pull Request(PR) to merge your feature branch into remote develop  
+###Create a Pull Request(PR) to merge your feature branch into remote develop  
 
 Prerequisites:  
   - Your feature branch should be up to date with the most recent develop commit (see above notes under "Keeping your feature branch up to date with most recent commits in develop branch")    
