@@ -1,6 +1,10 @@
-Welcome to the sivic wiki!
+## SIVIC Development with GIT.
 
-SIVIC Development with GIT.
+We are basing our development model on the following article.  The major difference is that we are pushing our features to origin for visibility by other developers. 
+[GIT Development Model]( http://nvie.com/posts/a-successful-git-branching-model/)
+
+***
+### Creating a feature branch for new development
 
 1.  clone repo and checkout develop branch: 
 `git clone git@github.com:SIVICLab/sivic.git`
@@ -12,12 +16,16 @@ SIVIC Development with GIT.
 3.  After committing changes to your local feature branch, push the new branch to the remote: 
 `git push -u origin feature/feature_name`
 
+***
+
+### Keeping your feature branch up to date with most recent commits in develop branch
 
 
-----------------------
+
+***
+
 Testing:
 checkout test cases from UCSF Radiology SVN repo (`URL: https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data`) nto the root of your git clone:
 
 `cd sivic`
 `svn co  https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data test_data`
-
