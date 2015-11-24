@@ -72,6 +72,23 @@ Prerequisites:
 `git branch -a`  
 
 ***
+###Building the package for development and debugging:  
+
+To configure and build for debugging out-of-source:  
+1.  Make a sub-dir for the out-of-source debugging build.  For example: 
+    `mkdir working/debug`  
+
+2.  cd into this directory and configure    
+    `cd working/debug`  
+
+    `make -f ../../Makefile.ctest configure_debug`
+
+3.  build the entire project, e.g.: 
+    `make -j4`
+
+***
+
+
 ###Testing:  
 This describes how to run the CTest suite for the SIVIC project.  
 
