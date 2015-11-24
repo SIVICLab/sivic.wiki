@@ -83,7 +83,7 @@ To configure and build for debugging out-of-source:
 
     `make -f ../../Makefile.ctest configure_debug`
 
-3.  build the entire project, e.g.: 
+3.  build the entire project, e.g.:   
     `make -j4`
 
 ***
