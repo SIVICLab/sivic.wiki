@@ -48,7 +48,10 @@ Prerequisites:
   
 1.  [Create New SIVIC PR](https://github.com/SIVICLab/sivic/pulls)  
 2.  Set "base:" dropdown to "develop"
-3.  Set "compare:" dropdown to the feature you want to 
+3.  Set "compare:" dropdown to the feature you want to merge into develop
+4.  add "needs review" tag
+5.  add the revision number tag under milestones
+6.  Document your feature including any API changes, state that the test suite passed and if you needed to add new test cases.   
 
 ***
 
