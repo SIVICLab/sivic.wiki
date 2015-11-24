@@ -76,8 +76,8 @@ Prerequisites:
 This describes how to run the CTest suite for the SIVIC project.  
 
 1.  Checkout test cases from UCSF Radiology SVN repo (`URL: https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data`) into the root of your git clone:      
-    `cd sivic`
-    `svn co https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data test_data`
+    `cd sivic`  
+    `svn co https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data test_data`  
 
 2.  Make a sub-dir for out-of-source build/test.  For example: 
     `mkdir working/testing`  
