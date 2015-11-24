@@ -3,6 +3,9 @@
 We are basing our development model on the following article.  The major difference is that we are pushing our features to origin for visibility by other developers. 
 [GIT Development Model]( http://nvie.com/posts/a-successful-git-branching-model/)
 
+http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes-to-a-feature-branch
+
+
 ***
 ### Creating a feature branch for new development
 
@@ -19,18 +22,39 @@ We are basing our development model on the following article.  The major differe
 ***
 
 ## Develop and stage your work in your local branch
-`git status`
-`git add <some-file>`
-`git commit`
+`git status`  
+`git add <some-file>`  
+`git commit`  
+
 
 ***
 
 ### Keeping your feature branch up to date with most recent commits in develop branch
 "To integrate one branch into another you have to either merge or rebase. Since it's only safe to rebase commits that aren't referenced anywhere else (not merged to other local branches; not pushed to any remote), it's generally better to merge."[`[ref]`](http://stackoverflow.com/questions/17859915/how-to-merge-git-commits-in-the-develop-branch-to-a-feature-branch)
 
-http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes-to-a-feature-branch
+`git checkout develop`  
+`git pull`  
+`git checkout feature/feature_name`  
+Now merge the named branch (origin/develop) into your current checked out branch (feature/feature_name)  
+`git merge origin/develop`   
 
 ***
+Create a Pull Request(PR) to merge your feature branch into remote develop  
+
+Prerequisites:  
+  - Your feature branch should be up to date with the most recent master  
+  - You should have run the SIVIC test suite (link to instructions)
+  
+
+***
+
+## Check to see the current branches: 
+
+`git branch -a`
+***
+
+
+
 
 Testing:  
 checkout test cases from UCSF Radiology SVN repo (`URL: https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data`) into the root of your git clone:  
