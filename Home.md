@@ -11,3 +11,12 @@ SIVIC Development with GIT.
 
 3.  After committing changes to your local feature branch, push the new branch to the remote: 
 `git push -u origin feature/feature_name`
+
+
+
+----------------------
+Testing:
+checkout test cases from UCSF Radiology SVN repo (`URL: https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data`) nto the root of your git clone:
+`cd sivic`
+`svn co  https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data test_data`
+
