@@ -15,8 +15,8 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 2.  checkout develop branch:   
 `git checkout develop`  
 
-3.  create a feature branch, by convention feature/feature_name, that is based on the "develop" branch:  
-`git checkout -b feature/feature_name develop`    
+3.  create a new feature branch, by convention _feature/feature_name_, that is based on the remote "origin/develop" branch (this new branch will track origin/develop):  
+`git checkout -b feature/feature_name origin/develop`    
 
 4.  After committing changes to your local feature branch, push the new branch to the remote:   
 `git push -u origin feature/feature_name`  
