@@ -43,10 +43,10 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 3.  Now merge origin/develop into your current checked out feature branch (feature/feature_name):  
 `git merge origin/develop`   
 
-4.  Push your merged feature branch to the remote:
+4.  Push your merged feature branch to the remote:  
 `git push`
 
-5.  If your feature is ready to merge into the remote develop branch:
+5.  If your feature is ready to merge into the remote develop branch:  
   * add any test cases if you haven't already done so (test driven dev!), see below
   * run the test suite, see below  
   * submit a PR, see below  
