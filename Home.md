@@ -21,7 +21,7 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 
 ***
 
-## Develop and stage your work in your local branch, push your feature changes to remote: 
+### Develop and stage your work in your local branch, push your feature changes to remote: 
 `git status`  
 `git add <some-file>`  
 `git commit`  
@@ -30,7 +30,7 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 
 ***
 
-### Keeping your feature branch up to date with most recent commits in develop branch
+### Keeping your feature branch up to date with most recent commits in develop branch  
 "To integrate one branch into another you have to either merge or rebase. Since it's only safe to rebase commits that aren't referenced anywhere else (not merged to other local branches; not pushed to any remote), it's generally better to merge."[`[ref]`](http://stackoverflow.com/questions/17859915/how-to-merge-git-commits-in-the-develop-branch-to-a-feature-branch)
 
 `git checkout develop`  
@@ -43,20 +43,19 @@ Now merge the named branch (origin/develop) into your current checked out branch
 Create a Pull Request(PR) to merge your feature branch into remote develop  
 
 Prerequisites:  
-  - Your feature branch should be up to date with the most recent master  
+  - Your feature branch should be up to date with the most recent develop commit (see above notes under "Keeping your feature branch up to date with most recent commits in develop branch")    
   - You should have run the SIVIC test suite (link to instructions)
   
 1.  [Create New SIVIC PR](https://github.com/SIVICLab/sivic/pulls)  
-2.  
+2.  Set "base:" dropdown to "develop"
+3.  Set "compare:" dropdown to the feature you want to 
 
 ***
 
-## Check to see the current branches: 
+### Check to see the current branches: 
 
 `git branch -a`
 ***
-
-
 
 
 Testing:  
