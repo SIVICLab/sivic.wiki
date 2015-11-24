@@ -21,10 +21,11 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 
 ***
 
-## Develop and stage your work in your local branch
+## Develop and stage your work in your local branch, push your feature changes to remote: 
 `git status`  
 `git add <some-file>`  
 `git commit`  
+`git push`
 
 
 ***
@@ -45,6 +46,8 @@ Prerequisites:
   - Your feature branch should be up to date with the most recent master  
   - You should have run the SIVIC test suite (link to instructions)
   
+1.  [Create New SIVIC PR](https://github.com/SIVICLab/sivic/pulls)  
+2.  
 
 ***
 
