@@ -17,6 +17,7 @@ SIVIC Development with GIT.
 ----------------------
 Testing:
 checkout test cases from UCSF Radiology SVN repo (`URL: https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data`) nto the root of your git clone:
+
 `cd sivic`
 `svn co  https://intrarad.ucsf.edu/svn/rad_software/surbeck/brain/sivic/trunk/test_data test_data`
 
