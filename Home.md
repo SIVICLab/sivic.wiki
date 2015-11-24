@@ -10,16 +10,25 @@ We are basing our development model on the following article.  The major differe
 `git clone git@github.com:SIVICLab/sivic.git`
 `git checkout develop`
 
-2.  create a feature branch, by convention feature/feature_name:  
-`git checkout -b feature/feature_name`
+2.  create a feature branch, by convention feature/feature_name, that is based on the "develop" branch:  
+`git checkout -b feature/feature_name` develop
 
 3.  After committing changes to your local feature branch, push the new branch to the remote:   
 `git push -u origin feature/feature_name`
 
 ***
 
+## Develop and stage your work in your local branch
+`git status`
+`git add <some-file>`
+`git commit`
+
+***
+
 ### Keeping your feature branch up to date with most recent commits in develop branch
 "To integrate one branch into another you have to either merge or rebase. Since it's only safe to rebase commits that aren't referenced anywhere else (not merged to other local branches; not pushed to any remote), it's generally better to merge."[`[ref]`](http://stackoverflow.com/questions/17859915/how-to-merge-git-commits-in-the-develop-branch-to-a-feature-branch)
+
+http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes-to-a-feature-branch
 
 ***
 
