@@ -9,7 +9,7 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 ***
 ### Creating a feature branch for new development
 
-1.  Clone repo (only do this once the first time).  https is recommended, but the ssh version (2nd) is also included here:  
+1.  Clone repo (only do this once the first time).  https is recommended, but the ssh version (2nd) is also included here:    
 `git clone https://github.com/SIVICLab/sivic.git`
 `git clone git@github.com:SIVICLab/sivic.git`  
 
