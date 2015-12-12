@@ -74,7 +74,7 @@ Prerequisites:
 
 1. Check to see the current branches and:   
 `git branch -a`  
-2.  Diff current branch vs remote, example
+2.  Diff current branch vs remote, example:  
 `git diff feature/feature_name remote/develop`   
 
 
