@@ -70,9 +70,13 @@ Prerequisites:
 
 ***
 
-### Check to see the current branches: 
+### Useful commands: 
 
+1. Check to see the current branches and:   
 `git branch -a`  
+2.  Diff current branch vs remote, example
+`git diff feature/feature_name remote/develop`   
+
 
 ***
 ###Building the package for development and debugging:  
