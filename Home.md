@@ -74,9 +74,10 @@ Prerequisites:
 
 1. Check to see the current branches and:   
 `git branch -a`  
-2.  Diff current branch vs remote, example (list file diffs, or only file names):    
+2.  Diff current branch vs remote, examples (list file diffs, or only file names, or the diffs from a specific file):    
 `git diff feature/feature_name origin/develop`  
 `git diff feature/feature_name origin/develop --name-only`  
+`git diff feature/idf_image_loading origin/develop libs/src/svkDcmHeader.h`
 
 
 ***
