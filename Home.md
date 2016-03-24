@@ -36,7 +36,7 @@ http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes
 ### Keeping your feature branch up to date with most recent commits in develop branch  
 "To integrate one branch into another you have to either merge or rebase. Since it's only safe to rebase commits that aren't referenced anywhere else (not merged to other local branches; not pushed to any remote), it's generally better to merge."[`[ref]`](http://stackoverflow.com/questions/17859915/how-to-merge-git-commits-in-the-develop-branch-to-a-feature-branch)
 
-1.  Switch to the develop branch and pull down the most recent commits from the remote repo: 
+1.  Switch to the develop branch and pull down the most recent commits from the remote repo:  
 `git checkout develop`  
 `git pull`  
 
