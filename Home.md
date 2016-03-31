@@ -78,6 +78,8 @@ Prerequisites:
 `git diff feature/feature_name origin/develop`  
 `git diff feature/feature_name origin/develop --name-only`  
 `git diff feature/idf_image_loading origin/develop libs/src/svkDcmHeader.h`
+3.  configure to only push/pull current branch:  
+`git config push.default simple`  
 
 
 ***
