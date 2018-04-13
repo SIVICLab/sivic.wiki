@@ -2,7 +2,6 @@
 
 We are basing our development model on this article: [GIT Development Model]( http://nvie.com/posts/a-successful-git-branching-model/) .  The major difference is that we are pushing our features to origin for visibility by other developers. 
 
-random interesting post to contemplate
 http://stackoverflow.com/questions/21661263/gitflow-safely-merge-develop-changes-to-a-feature-branch
 
 
