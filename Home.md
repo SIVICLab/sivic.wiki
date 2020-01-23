@@ -111,7 +111,7 @@ This describes how to run the CTest suite for the SIVIC project.
     `cd working/testing`  
 
 3.  Run the "experimental_fast" target in the top level Makefile (Makefile.ctest):  
-    `../../make -f Makefile.ctest experimental_fast`  
+    `make -f ../../Makefile.ctest experimental_fast`  
 
 4.  If a particular test fails you can rerun it and look at the diffs.  For example if the test named "11XPF_2_DDF" fails and you want to rerun that single test:   
     `ctest -R 11XPF_2_DDF --verbose`  
